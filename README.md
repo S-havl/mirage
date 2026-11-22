@@ -7,7 +7,7 @@
 
 **Current Version:** v6.0.0
 
-MIRAGE is an offensive hacking framework covering all stages of the offensive methodology, written purely in C (Under development).
+MIRAGE is an offensive hacking framework covering all stages of the offensive methodology, written purely in C.
 
 The focus of this project is to require absolutely zero dependencies, be easy to compile, easy to execute, and easy to use with just the necessary amount of abstractions to keep the user's workflow smooth, fast, and effective.
 
