@@ -43,13 +43,11 @@ mirage >
 ## Project Architecture
 ```
 .
-├── images/             # Test images, screenshots, etc.
+├── docs/               # Documentation, demos, images, etc
 ├── include/            # Header files used in the source code
-├── modules/            # Location of routes and modules
-├── src/                # Framework source code
-│   ├── console/        # Console-only utilities (SAC)
-│   ├── core/           # Framework workflow core (State Machine)
-│   └── modules/        # Module workflow core (Module registration)
+├── console/            # Console-only utilities (SAC)
+├── core/               # Framework workflow core (State Machine)
+├── modules/            # Module workflow core (Module registration)
 ├── LICENSE             # Project license
 ├── Makefile            # Project build automation
 └── README.md           # Project documentation
@@ -115,9 +113,9 @@ modules/net/spoof/arp_mitm/arp_mitm.c
 
 ### Registering Your Module
 
-To expose your module within Mirage, declare its entry-point function and register it in `src/modules/modules.c`:
+To expose your module within Mirage, declare its entry-point function and register it in `modules/modules.c`:
 ```c
-// In src/modules/modules.c
+// In modules/modules.c
 // Declare the module entry point with `extern` (must take `void` and return `void`).
 extern void arp_mitm(void);
 
@@ -139,7 +137,7 @@ static module_descriptor_t registered_modules[] = {
 Quick checklist before submitting:
 - [ ] No external dependencies added.
 - [ ] Placed under `modules/<category>/<subcategory>/<module_name>/` with a non-`main` `void fn(void)` entry point.
-- [ ] Registered in `src/modules/modules.c` and compiled with `make`.
+- [ ] Registered in `modules/modules.c` and compiled with `make`.
 - [ ] Formatted with `make format` with clean resource handling.
 - [ ] Uses `include/console/console.h` colors and `[*]`, `[+]`, `[-]`, `[!]`, `[?]` log prefixes.
 
