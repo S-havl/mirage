@@ -1,6 +1,6 @@
 CC := gcc
 CFLAGS := -O2 -Wall -Wextra -Iinclude
-SRC := core/main.c core/core.c modules/modules.c modules/net/spoof/arp_mitm/arp_mitm.c
+SRC :=
 BUILD_DIR := build
 TARGET := mirage
 
