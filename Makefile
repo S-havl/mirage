@@ -1,6 +1,6 @@
 CC := gcc
 CFLAGS := -O2 -Wall -Wextra -Iinclude
-SRC :=
+SRC := core/main.c core/core.c console/banner.c
 BUILD_DIR := build
 TARGET := mirage
 
